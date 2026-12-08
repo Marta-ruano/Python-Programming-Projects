@@ -6,15 +6,13 @@
 ![Programming](https://img.shields.io/badge/Programming-F7D5E3?style=flat-square)
 ![Problem Solving](https://img.shields.io/badge/Problem%20Solving-E5DAF5?style=flat-square)
 
-Collection of Python programming projects developed during the Data and Systems Engineering degree at Universidad Politécnica de Madrid.
+Collection of three Python programming projects developed during the Data and Systems Engineering degree at Universidad Politécnica de Madrid.
 
-The repository contains three projects focused on applying programming concepts to different practical problems.
+## About the projects
 
-## Project overview
+These projects focus on applying Python programming concepts to different practical problems, working with functions, data structures and algorithms.
 
-The aim of these projects was to develop a foundation in Python programming, computational thinking and problem-solving.
-
-Each project focuses on a different application, progressing from basic programming exercises to more structured programs.
+Each project has its own implementation and can be executed independently.
 
 ---
 
@@ -22,37 +20,37 @@ Each project focuses on a different application, progressing from basic programm
 
 ### 📁 01 — Python Utilities
 
-Collection of Python utilities and programming exercises focused on solving different computational problems.
+Collection of Python functions and utilities designed to solve different programming problems.
 
-This project explores fundamental programming concepts, including functions, control structures and problem decomposition.
+The project focuses on organising code into reusable functions, working with different data types and implementing programming logic.
 
-![Python](https://img.shields.io/badge/Python-D4E5F7?style=flat-square)
 ![Functions](https://img.shields.io/badge/Functions-D4E5F7?style=flat-square)
 ![Algorithms](https://img.shields.io/badge/Algorithms-D4E5F7?style=flat-square)
+![Programming Logic](https://img.shields.io/badge/Programming%20Logic-D4E5F7?style=flat-square)
 
 [View project](./01-Utilities/)
 
 ### 📁 02 — Shopping List
 
-Python application focused on shopping list management.
+Python application for managing shopping lists.
 
-The project applies programming concepts to the organisation and management of information in a practical application.
+The project applies data structures and programming logic to the organisation and management of shopping information.
 
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-F7D5E3?style=flat-square)
-![Python](https://img.shields.io/badge/Python-F7D5E3?style=flat-square)
 ![Data Management](https://img.shields.io/badge/Data%20Management-F7D5E3?style=flat-square)
+![Python](https://img.shields.io/badge/Python-F7D5E3?style=flat-square)
 
 [View project](./02-Shopping_List/)
 
 ### 📁 03 — Skills Assistant
 
-Python project focused on skills-related information and the development of an assistant application.
+Python application focused on processing and managing skills-related information.
 
-The project brings together programming concepts covered throughout the course to solve a more structured problem.
+The project combines different programming concepts covered throughout the course to develop a more structured application.
 
-![Python](https://img.shields.io/badge/Python-E5DAF5?style=flat-square)
 ![Problem Solving](https://img.shields.io/badge/Problem%20Solving-E5DAF5?style=flat-square)
-![Programming Logic](https://img.shields.io/badge/Programming%20Logic-E5DAF5?style=flat-square)
+![Data Processing](https://img.shields.io/badge/Data%20Processing-E5DAF5?style=flat-square)
+![Algorithms](https://img.shields.io/badge/Algorithms-E5DAF5?style=flat-square)
 
 [View project](./03-Skills_Assistant/)
 
@@ -63,33 +61,56 @@ The project brings together programming concepts covered throughout the course t
 ```text
 Python-Programming-Projects/
 │
-├── 01-Utilities/          # Python utilities
-├── 02-Shopping_List/      # Shopping list application
-├── 03-Skills_Assistant/   # Skills assistant application
+├── 01-Utilities/
+│   └── utilidades.py
+│
+├── 02-Shopping_List/
+│   └── listadelacompra.py
+│
+├── 03-Skills_Assistant/
+│   └── habilidades.py
 │
 └── README.md
 ```
 
 ## Getting started
 
-Python 3 is required to run the projects.
+### Requirements
 
-Clone or download the repository and open the directory corresponding to the project you want to explore.
+- Python 3
 
-Each project contains its own implementation and can be explored independently.
+### Clone the repository
 
-Check the corresponding project documentation for specific execution instructions.
+```bash
+git clone https://github.com/Marta-ruano/Python-Programming-Projects.git
+cd Python-Programming-Projects
+```
+
+### 01 — Python Utilities
+
+```bash
+cd 01-Utilities
+python3 utilidades.py
+```
+
+### 02 — Shopping List
+
+```bash
+cd 02-Shopping_List
+python3 listadelacompra.py
+```
+
+### 03 — Skills Assistant
+
+```bash
+cd 03-Skills_Assistant
+python3 habilidades.py
+```
+
+Run each set of commands from the main repository directory.
 
 ---
 
-## Learning outcomes
-
-- Understanding Python programming fundamentals.
-- Applying programming logic to practical problems.
-- Working with functions and data structures.
-- Breaking down problems into smaller tasks.
-- Organising and documenting source code.
-
 ## Technologies
 
-`Python` · `Algorithms` · `Data Structures` · `Git` · `GitHub`
+`Python` · `Functions` · `Algorithms` · `Data Structures` · `Git` · `GitHub`
