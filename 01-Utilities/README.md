@@ -1,6 +1,6 @@
 # 01 — Utilities
 
-![Python](https://img.shields.io/badge/Python-3.10+-D4E5F7?style=flat-square&logo=python&logoColor=365C80)
+![Python](https://img.shields.io/badge/Python%203-D4E5F7?style=flat-square&logo=python&logoColor=365C80)
 ![Programming](https://img.shields.io/badge/Programming%20Fundamentals-F7D5E3?style=flat-square)
 ![CLI](https://img.shields.io/badge/CLI-E5DAF5?style=flat-square)
 
